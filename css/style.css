@@ -50,3 +50,20 @@ nav a {
 nav a:hover {
     color: white;
 }
+
+h2 {
+    color: #14213d;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #fca311;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #e76f00;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
