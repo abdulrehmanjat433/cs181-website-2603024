@@ -1,48 +1,55 @@
-# cs181-website-2603024
-
 # Sports Legends Website
 
 ## About the Project
+Sports Legends is a multi-page website dedicated to famous athletes from different sports. It highlights their achievements, contributions, and inspiring journeys.
 
-Sports Legends is a multi-page website dedicated to
-famous athletes from different sports around the world.
+## Website Pages
+The website contains five main pages:
 
-The website presents athlete profiles, photographs,
-career achievements and interesting information.
+1. **Home:** Introduction to the Sports Legends website.
+2. **About:** Information about the purpose and goals of the website.
+3. **Gallery:** Displays eight famous athletes with sports-related photographs and descriptions.
+4. **Achievements:** Highlights important sporting achievements and milestones.
+5. **Contact:** Provides a form for visitors to send messages.
 
 ## Technologies Used
-
 - HTML5
 - CSS3
 - JavaScript
-- JSON
+- Visual Studio Code
+- Git and GitHub
 
-## Website Pages
-
-1. Home
-2. About
-3. Gallery
-4. Achievements
-5. Contact
+## Project Structure
+```text
+Sports-Legends/
+├── index.html
+├── about.html
+├── gallery.html
+├── achievements.html
+├── contact.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js
+│   └── contact.js
+├── data/
+│   └── items.json
+└── README.md
 
 ## Features
+- Multi-page website navigation.
+- Responsive gallery layout.
+- Eight athlete cards.
+- Sports-related photographs.
+- Attractive styling and card hover effects.
+- Contact form.
+- User-friendly design.
 
-- Responsive website layout
-- Athlete profiles and photographs
-- Searchable athlete gallery
-- Career achievements
-- Contact form with validation
-- Dark mode
-- Mobile navigation
-
-## How to Run
-
-1. Open the project folder in Visual Studio Code.
-2. Install the Live Server extension.
-3. Open index.html.
-4. Right-click and select Open with Live Server.
+## How to Run the Website
+1. Download or clone the project from GitHub.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` using the Live Server extension.
+4. Navigate through the website using the navigation menu.
 
 ## Project Purpose
-
-This project was created to practise HTML,
-CSS, JavaScript and website development.
+The purpose of this project is to demonstrate basic web development skills using HTML, CSS, and JavaScript while celebrating famous sports personalities.
