@@ -79,3 +79,21 @@ footer {
 footer p {
     margin: 0;
 }
+
+.featured {
+    margin-top: 30px;
+}
+
+.athlete-card {
+    background-color: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border-left: 5px solid #fca311;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.athlete-card:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
