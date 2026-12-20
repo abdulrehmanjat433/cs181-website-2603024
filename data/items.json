@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Lionel Messi",
+    "sport": "Football",
+    "country": "Argentina",
+    "description": "Admired for close control, creativity and an extraordinary career with club and country.",
+    "image": "images/messi.jpg",
+    "imageAlt": "Football pitch representing the sport of Lionel Messi"
+  },
+  {
+    "name": "Cristiano Ronaldo",
+    "sport": "Football",
+    "country": "Portugal",
+    "description": "Celebrated for athleticism, goal scoring and a long career at the highest level.",
+    "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Football match representing Cristiano Ronaldo's sport"
+  },
+  {
+    "name": "Michael Jordan",
+    "sport": "Basketball",
+    "country": "United States",
+    "description": "A six-time NBA champion admired for competitive spirit and scoring ability.",
+    "image": "https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Basketball and hoop on an indoor court"
+  },
+  {
+    "name": "LeBron James",
+    "sport": "Basketball",
+    "country": "United States",
+    "description": "Known for his all-around game, leadership and longevity in professional basketball.",
+    "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Basketball court during a game"
+  },
+  {
+    "name": "Sachin Tendulkar",
+    "sport": "Cricket",
+    "country": "India",
+    "description": "One of cricket's most celebrated batters, known for a remarkable international career.",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Cricket ground with players during a match"
+  },
+  {
+    "name": "Imran Khan",
+    "sport": "Cricket",
+    "country": "Pakistan",
+    "description": "A celebrated all-rounder and captain who led Pakistan to the 1992 Cricket World Cup title.",
+    "image": "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Cricket stadium during a match"
+  },
+  {
+    "name": "Serena Williams",
+    "sport": "Tennis",
+    "country": "United States",
+    "description": "A champion whose achievements and powerful game influenced generations of tennis players.",
+    "image": "https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Tennis court with net"
+  },
+  {
+    "name": "Usain Bolt",
+    "sport": "Athletics",
+    "country": "Jamaica",
+    "description": "A record-setting sprinter known for speed and memorable performances on the track.",
+    "image": "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "Running track lanes ready for an athletics event"
+  }
+]
