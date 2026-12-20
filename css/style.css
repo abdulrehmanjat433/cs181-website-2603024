@@ -165,3 +165,21 @@ button:hover {
         margin: 10px;
     }
 }
+
+#backToTop {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    background-color: #14213d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#backToTop:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
